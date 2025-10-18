@@ -3,19 +3,27 @@
     background: black;
     padding:10px;
     display: inline-block;
-    margin: auto;
+    margin: 20px;
 }
 .light {
     width: 100px;
     height: 100px;
-    border-radius: 50%;
+    border-radius:50px;
 }
-    .red {
-        background: red;
-    }
-    .yellow {
-        background: yellow;
-    }
-    .green {
-        background: greenyellow;
-    }
+.red {
+    background: red;
+    margin: 20px;
+}
+.yellow {
+    background: yellow;
+    margin: 20px;
+}
+.green {
+    background: greenyellow;
+    margin: 20px;
+}
+.glow {
+  box-shadow: 0 0 20px 4px lightblue;
+}
+
+    
